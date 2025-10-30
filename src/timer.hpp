@@ -1,3 +1,15 @@
-#include <string>
+#pragma once
+#include <ctime>
 
-std::string pretty_print();
+class Timer {
+private:
+    std::time_t startTime;
+    std::time_t endTime;
+    bool running;
+
+public:
+    Timer();
+    void start();
+    void stop();
+    int elapsed() const;
+};
